@@ -1,0 +1,6 @@
+{
+  "name": "Tailor & Thread Sales Analytics",
+  "description": "Interactive sales analytics dashboard for exploring revenue trends, product performance, payment methods, basket patterns, and order-level records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
