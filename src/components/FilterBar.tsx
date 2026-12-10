@@ -95,7 +95,7 @@ export function FilterBar({
                 max={filters.dateEnd || bounds.maxDate}
                 value={filters.dateStart}
                 onChange={(e) => onChange({ ...filters, dateStart: e.target.value })}
-                className="rounded-md border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-xs text-slate-800 tabular-nums focus:border-blue-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
+                className="h-9 rounded-md border border-slate-200 bg-white px-2.5 font-mono text-xs leading-normal text-slate-800 tabular-nums focus:border-blue-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
               />
               <span aria-hidden="true" className="text-slate-400">
                 to
@@ -110,7 +110,7 @@ export function FilterBar({
                 max={bounds.maxDate}
                 value={filters.dateEnd}
                 onChange={(e) => onChange({ ...filters, dateEnd: e.target.value })}
-                className="rounded-md border border-slate-200 bg-white px-2.5 py-1.5 font-mono text-xs text-slate-800 tabular-nums focus:border-blue-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
+                className="h-9 rounded-md border border-slate-200 bg-white px-2.5 font-mono text-xs leading-normal text-slate-800 tabular-nums focus:border-blue-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
               />
             </div>
           </div>
@@ -127,7 +127,7 @@ export function FilterBar({
               onChange={(e) => onChange({ ...filters, searchQuery: e.target.value })}
               placeholder="Filter order, product, payment..."
               aria-label="Search sales records"
-              className="w-full rounded-md border border-slate-200 bg-white py-1.5 pr-8 pl-8 text-xs text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+              className="h-9 w-full rounded-md border border-slate-200 bg-white pr-8 pl-8 text-xs leading-normal text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
             />
             {filters.searchQuery && (
               <button
@@ -190,7 +190,7 @@ export function FilterBar({
                     products: e.target.value ? [e.target.value] : [],
                   })
                 }
-                className="max-w-[210px] truncate rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 focus:border-blue-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
+                className="h-8 max-w-[220px] rounded-md border border-slate-200 bg-white px-2.5 text-xs font-medium leading-normal text-slate-700 focus:border-blue-600 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200"
               >
                 <option value="">All Products ({bounds.allProducts.length})</option>
                 {bounds.allProducts.map((product) => (

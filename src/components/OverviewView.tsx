@@ -184,44 +184,44 @@ export function OverviewView({
 
   return (
     <div className="space-y-6">
-      {/* 4-column flat hairline KPI strip */}
-      <div className="grid grid-cols-1 divide-y divide-slate-200 rounded-lg border border-slate-200 bg-white sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
-        <div className="p-5">
-          <div className="text-xs font-medium text-slate-500 dark:text-slate-400">
+      {/* 4-column pastel-colorized KPI panels */}
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="rounded-lg border border-sky-200/90 bg-sky-50/90 p-5 dark:border-sky-800/60 dark:bg-sky-950/35">
+          <div className="text-xs font-medium text-sky-900/75 dark:text-sky-200/80">
             Total Revenue
           </div>
           <div className="mt-2 font-mono text-2xl font-semibold tracking-tight text-slate-900 tabular-nums dark:text-white">
             {formatCurrency(kpis.totalRevenue)}
           </div>
-          <div className="mt-2 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+          <div className="mt-2 flex items-center gap-2 text-xs text-sky-900/70 dark:text-sky-200/70">
             <span className="font-mono tabular-nums">{formatCurrency(kpis.avgDailyRevenue)}/day</span>
             <span aria-hidden="true">·</span>
             <span className="font-mono tabular-nums">{kpis.activeDays} active days</span>
           </div>
         </div>
 
-        <div className="p-5 sm:border-l sm:border-slate-200 lg:border-l-0 dark:sm:border-slate-800">
-          <div className="text-xs font-medium text-slate-500 dark:text-slate-400">
+        <div className="rounded-lg border border-emerald-200/90 bg-emerald-50/90 p-5 dark:border-emerald-800/60 dark:bg-emerald-950/35">
+          <div className="text-xs font-medium text-emerald-900/75 dark:text-emerald-200/80">
             Unique Orders
           </div>
           <div className="mt-2 font-mono text-2xl font-semibold tracking-tight text-slate-900 tabular-nums dark:text-white">
             {kpis.uniqueOrders.toLocaleString()}
           </div>
-          <div className="mt-2 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+          <div className="mt-2 flex items-center gap-2 text-xs text-emerald-900/70 dark:text-emerald-200/70">
             <span className="font-mono tabular-nums">
               {kpis.multiItemOrders} multi-item ({formatPercent(kpis.multiItemRate)})
             </span>
           </div>
         </div>
 
-        <div className="border-t border-slate-200 p-5 lg:border-t-0 dark:border-slate-800">
-          <div className="text-xs font-medium text-slate-500 dark:text-slate-400">
+        <div className="rounded-lg border border-violet-200/90 bg-violet-50/90 p-5 dark:border-violet-800/60 dark:bg-violet-950/35">
+          <div className="text-xs font-medium text-violet-900/75 dark:text-violet-200/80">
             Items Sold
           </div>
           <div className="mt-2 font-mono text-2xl font-semibold tracking-tight text-slate-900 tabular-nums dark:text-white">
             {kpis.itemsSold.toLocaleString()}
           </div>
-          <div className="mt-2 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+          <div className="mt-2 flex items-center gap-2 text-xs text-violet-900/70 dark:text-violet-200/70">
             <span className="font-mono tabular-nums">
               {kpis.avgItemsPerOrder.toFixed(2)} items/order
             </span>
@@ -230,14 +230,14 @@ export function OverviewView({
           </div>
         </div>
 
-        <div className="border-t border-slate-200 p-5 sm:border-l lg:border-t-0 lg:border-l-0 dark:border-slate-800">
-          <div className="text-xs font-medium text-slate-500 dark:text-slate-400">
+        <div className="rounded-lg border border-amber-200/90 bg-amber-50/90 p-5 dark:border-amber-800/60 dark:bg-amber-950/35">
+          <div className="text-xs font-medium text-amber-900/75 dark:text-amber-200/80">
             Average Order Value
           </div>
           <div className="mt-2 font-mono text-2xl font-semibold tracking-tight text-slate-900 tabular-nums dark:text-white">
             {formatCurrency(kpis.avgOrderValue)}
           </div>
-          <div className="mt-2 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+          <div className="mt-2 flex items-center gap-2 text-xs text-amber-900/70 dark:text-amber-200/70">
             <span>Avg item</span>
             <span className="font-mono tabular-nums">{formatCurrency(kpis.avgItemPrice)}</span>
             {kpis.peakDay && (
